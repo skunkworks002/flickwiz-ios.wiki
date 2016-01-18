@@ -9,8 +9,10 @@
 |2.2|THEME CHANGES|DONE|
 |2.3|SHARE FUNCTIONALITY|DONE|
 |2.4|MORE DETAILS OF MOVIE|DONE|
-|2.5|ACTOR AND GENRE DETAIL PAGES|DONE|
+|2.5|ACTOR DETIAL |DONE|
+|2.6|Detail View's Of Writer's & Director's|DONE|
+|2.7|GENRE DETAIL PAGES|PENDING|
 
-*3. MS_JAN_2016 Third VERSION - Working On Detail View's Of Writer's & Director's *
+*3. MS_FEB_2016 Third VERSION - Working On Detail View's Of Writer's & Director's *
 |No.|Title|Status|
-|3.1|Detail View's Of Writer's & Director's |DONE|
+|3.1|CAPTURING FROM CAMERA|PENDING|
